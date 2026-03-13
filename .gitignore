@@ -1,0 +1,5 @@
+# Ignorar carpeta llamada eleven
+venv/
+
+# Ignorar cualquier archivo que empiece con eleven
+venv*
